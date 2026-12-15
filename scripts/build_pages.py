@@ -493,6 +493,12 @@ girls_qf_gallery = [
     ('assets/news/girls-qf-2.webp', 1600, 1066, 'A SACFC defender challenges for the ball near the penalty area.'),
     ('assets/news/girls-qf-3.webp', 1600, 1066, 'The coaching staff follow the play from the touchline.'),
     ('assets/news/girls-qf-4.webp', 1600, 1067, 'A SACFC Girls player looks up with the ball at her feet.'),
+    ('assets/news/girls-qf-5.webp', 1600, 1067, 'A SACFC Girls player drives forward past a KL Havana defender.'),
+    ('assets/news/girls-qf-6.webp', 1600, 1066, 'SACFC’s No. 12 shields the ball in front of the tournament backdrop.'),
+    ('assets/news/girls-qf-7.webp', 1600, 1066, 'A SACFC Girls player battles for the ball near the goal with the referee watching.'),
+    ('assets/news/girls-qf-8.webp', 1600, 1067, 'The SACFC goalkeeper clears the ball from the goal area.'),
+    ('assets/news/girls-qf-9.webp', 1600, 1067, 'SACFC’s No. 12 closes down a KL Havana player in midfield.'),
+    ('assets/news/girls-qf-10.webp', 1600, 1067, 'A SACFC Girls player carries the ball forward on her own.'),
 ]
 girls_qf_figures = ''.join(
     f'<figure><img src="{src}" width="{w}" height="{h}" alt="{escape(caption)}" loading="lazy"><figcaption>{escape(caption)}</figcaption></figure>'
