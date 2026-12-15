@@ -629,11 +629,11 @@ A SACFC defender challenges for the ball near the penalty area.|Pemain pertahana
 The coaching staff follow the play from the touchline.|Barisan jurulatih mengikuti perlawanan dari tepi padang.
 A SACFC Girls player looks up with the ball at her feet.|Pemain SACFC Girls mendongak dengan bola di kakinya.
 A SACFC Girls player drives forward past a KL Havana defender.|Pemain SACFC Girls memecut ke hadapan melepasi pertahanan KL Havana.
-SACFC’s No. 12 shields the ball in front of the tournament backdrop.|Pemain No. 12 SACFC melindungi bola di hadapan latar belakang kejohanan.
+A SACFC Girls player controls the ball as a KL Havana player closes in.|Pemain SACFC Girls mengawal bola sambil didekati pemain KL Havana.
 A SACFC Girls player battles for the ball near the goal with the referee watching.|Pemain SACFC Girls bersaing merebut bola berhampiran gol sambil diperhatikan pengadil.
 The SACFC goalkeeper clears the ball from the goal area.|Penjaga gol SACFC menendang bola keluar dari kawasan gol.
 SACFC’s No. 12 closes down a KL Havana player in midfield.|Pemain No. 12 SACFC menekan pemain KL Havana di tengah padang.
-A SACFC Girls player carries the ball forward on her own.|Pemain SACFC Girls membawa bola ke hadapan secara bersendirian.
+Two SACFC Girls players contest the ball.|Dua pemain SACFC Girls berebut bola.
 '''
 
 TRANSLATIONS = {}
