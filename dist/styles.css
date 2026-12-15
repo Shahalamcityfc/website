@@ -643,3 +643,44 @@ dialog{border:0;max-width:calc(100vw - 40px);max-height:calc(100dvh - 36px);padd
   font: 700 13px/1.5 var(--body);
   letter-spacing: normal;
 }
+.club-news-post p {
+  margin-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.news-hero-figure {
+  max-width: none;
+  margin: 0;
+}
+.news-hero-figure figcaption {
+  color: var(--muted);
+}
+.news-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 44px;
+}
+.news-gallery figure { margin: 0; }
+.news-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.news-gallery figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+@media (max-width: 640px) {
+  .news-gallery { grid-template-columns: 1fr; gap: 20px; margin-top: 30px; }
+  .club-news-post p { font-size: 14px; }
+}
+.club-news-list .feature-news-card { grid-column: 1 / -1; }
+.club-news-list .feature-news-card > img { height: 100%; }
+@media (max-width: 720px) {
+  .club-news-list .feature-news-card > img { height: auto; }
+}

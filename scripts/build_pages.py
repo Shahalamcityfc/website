@@ -27,6 +27,10 @@ ELITE_TRIAL_PAGE = 'u14-elite-trials.html'
 ELITE_TRIAL_TITLE = 'Open trials for the U14 Elite squad'
 ELITE_TRIAL_POSTER = 'assets/academy/u14-elite-2026-12-12.jpg'
 ELITE_TRIAL_VENUE = 'Footballhub @ Bandar Seri Coalfields'
+GIRLS_QF_PAGE = 'girls-quarter-finals-2026.html'
+GIRLS_QF_TITLE = 'SACFC Girls U12 and U15 teams reach quarter-finals on tournament debut'
+GIRLS_QF_DESCRIPTION = 'Shah Alam City FC’s U12 and U15 girls’ teams reached the quarter-finals of the Sime Darby FC tournament on their debut.'
+GIRLS_QF_HERO = 'assets/news/girls-qf-hero.webp'
 PROGRAMME_PAGE = 'programme-2027.html'
 PROGRAMME_TITLE = 'SACFC’s 2027 programme'
 PROGRAMME_DESCRIPTION = 'See which competitions our first team, Elite, Girls and Academy squads are preparing for in 2027.'
@@ -237,7 +241,7 @@ def shell(filename, title, description, body, hero_image='assets/first-team/phot
 <html lang="en" data-page="{filename}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | Shah Alam City FC</title><meta name="description" content="{escape(description)}">
 <meta name="theme-color" content="#5b142b"><meta property="og:title" content="{escape(title)} | Shah Alam City FC"><meta property="og:description" content="{escape(description)}"><meta property="og:type" content="website"><meta property="og:image" content="{ORIGIN}/{hero_image}"><meta property="og:locale" content="en_GB">
-<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=5b142b.2"><link rel="stylesheet" href="city-concept.css?v=5b142b"><script src="language.js"></script><script src="app.js" defer></script>
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=5b142b.3"><link rel="stylesheet" href="city-concept.css?v=5b142b"><script src="language.js"></script><script src="app.js" defer></script>
 </head><body id="top" class="city-concept{' city-home' if filename=='index.html' else ''}">{header(filename)}<main id="main">{body}</main>{footer()}</body></html>'''
     write_bilingual_page(ROOT, filename, html, ORIGIN)
 
@@ -356,10 +360,20 @@ founder_portraits = ''.join(person_image(PEOPLE[slug]) for slug in TOP_MANAGEMEN
 recruitment_date = '<time datetime="2026-11-17">17 November 2026</time>'
 elite_news_date = '<time datetime="2026-11-24">24 November 2026</time>'
 programme_date = '<time datetime="2026-11-27">27 November 2026</time>'
+girls_qf_date = '<time datetime="2026-12-15">15 December 2026</time>'
 club_news = f'''<section class="section club-news" id="club-news" aria-labelledby="club-news-title">
   <div class="container">
     <div class="city-section-title"><h2 id="club-news-title">Club News</h2></div>
     <div class="club-news-list">
+    <a class="club-news-card feature-news-card" href="{GIRLS_QF_PAGE}">
+      <img src="{GIRLS_QF_HERO}" width="1600" height="1067" alt="" loading="lazy">
+      <div class="club-news-card-copy">
+        {girls_qf_date}
+        <h3>{GIRLS_QF_TITLE}</h3>
+        <p>SACFC Girls U12 and U15 reached the quarter-finals on their tournament debut.</p>
+        <span class="text-link">Read the story</span>
+      </div>
+    </a>
     <a class="club-news-card programme-news-card" href="{PROGRAMME_PAGE}">
       <img src="{PROGRAMME_COVER}" width="1122" height="656" alt="" loading="lazy">
       <div class="club-news-card-copy">
@@ -473,6 +487,35 @@ elite_trial = f'''<article class="section club-news-post">
     </figure>
   </div></article>'''
 shell(ELITE_TRIAL_PAGE, ELITE_TRIAL_TITLE, elite_trial_description, elite_trial, ELITE_TRIAL_POSTER)
+
+girls_qf_gallery = [
+    ('assets/news/girls-qf-1.webp', 1600, 1066, 'The SACFC squad and coaching staff on the bench during a match.'),
+    ('assets/news/girls-qf-2.webp', 1600, 1066, 'A SACFC defender challenges for the ball near the penalty area.'),
+    ('assets/news/girls-qf-3.webp', 1600, 1066, 'The coaching staff follow the play from the touchline.'),
+    ('assets/news/girls-qf-4.webp', 1600, 1067, 'A SACFC Girls player looks up with the ball at her feet.'),
+]
+girls_qf_figures = ''.join(
+    f'<figure><img src="{src}" width="{w}" height="{h}" alt="{escape(caption)}" loading="lazy"><figcaption>{escape(caption)}</figcaption></figure>'
+    for src, w, h, caption in girls_qf_gallery
+)
+girls_qf_hero_caption = 'A SACFC Girls player drives forward with the ball.'
+girls_qf = f'''<article class="section club-news-post">
+  <div class="container club-news-post-grid">
+    <div>
+      <div class="club-news-post-meta"><a class="inline-link" href="index.html#club-news">Club News</a>{girls_qf_date}</div>
+      <h1>{GIRLS_QF_TITLE}</h1>
+      <p class="club-news-post-intro">After just three training sessions together, Shah Alam City FC’s Under-12 and Under-15 girls’ teams both reached the quarter-finals of the Sime Darby FC tournament. The two-day competition was the first for both squads, giving the players a result to be proud of as they closed out 2026. The tournament was held from 11 to 13 December at Padang Sime Darby, Bukit Jelutong.</p>
+      <p>The coaches and club management thank every player for giving her all on the pitch and every parent who made time to cheer the teams on from the touchline.</p>
+      <p>Looking ahead to 2027, SACFC Girls have received an invitation to compete in the FAM Liga Puteri and are also planning to enter the FAS Girls League. The club will now focus on recruiting players and setting a regular training schedule so both squads can keep developing together.</p>
+    </div>
+    <figure class="recruitment-poster news-hero-figure">
+      <img src="{GIRLS_QF_HERO}" width="1600" height="1067" alt="{escape(girls_qf_hero_caption)}" fetchpriority="high">
+      <figcaption>{escape(girls_qf_hero_caption)}</figcaption>
+    </figure>
+  </div>
+  <div class="container news-gallery">{girls_qf_figures}</div>
+</article>'''
+shell(GIRLS_QF_PAGE, GIRLS_QF_TITLE, GIRLS_QF_DESCRIPTION, girls_qf, GIRLS_QF_HERO)
 
 first=f'''<section class="first-team-hero"><div class="container first-team-head"><div><p class="eyebrow light">SHAH ALAM CITY FC · FIRST TEAM</p><h1>WE CARRY<br><em>OUR CITY.</em></h1><p>Commitment in every session.<br>Pride in every match.</p></div><figure>{FIRST_TEAM_PHOTO.image(priority=True)}<figcaption>ONE BADGE. ONE TEAM. ONE CITY.</figcaption></figure></div></section>'''
 first+=f'''<section class="section"><div class="container intro-grid"><div><p class="eyebrow">THE FIRST TEAM</p><h2>ONE BADGE.<br>EVERY CHALLENGE.</h2></div><div><p class="lead">Our first team represents the ambition, identity and community of Shah Alam City FC.</p><p>We play with purpose: possession, technical quality, tactical understanding and discipline. The work happens together, from the training pitch to the final whistle.</p>{button('Contact team management','contact.html?topic=First+team','button-maroon')}</div></div></section>

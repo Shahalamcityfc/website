@@ -615,6 +615,19 @@ Type of partnership|Jenis kerjasama
 Open to suggestions|Terbuka kepada cadangan
 Other collaboration|Kerjasama lain
 Choose website language|Pilih bahasa laman web
+SACFC Girls U12 and U15 teams reach quarter-finals on tournament debut|SACFC Girls U12 dan U15 mara ke suku akhir pada penampilan sulung
+SACFC Girls U12 and U15 reached the quarter-finals on their tournament debut.|SACFC Girls U12 dan U15 mara ke suku akhir pada penampilan sulung.
+Read the story|Baca berita penuh
+15 December 2026|15 Disember 2026
+Shah Alam City FC’s U12 and U15 girls’ teams reached the quarter-finals of the Sime Darby FC tournament on their debut.|Skuad U12 dan U15 SACFC Girls mara ke suku akhir Kejohanan Sime Darby FC pada penampilan sulung mereka.
+After just three training sessions together, Shah Alam City FC’s Under-12 and Under-15 girls’ teams both reached the quarter-finals of the Sime Darby FC tournament. The two-day competition was the first for both squads, giving the players a result to be proud of as they closed out 2026. The tournament was held from 11 to 13 December at Padang Sime Darby, Bukit Jelutong.|Selepas hanya tiga sesi latihan bersama, skuad U12 dan U15 Shah Alam City FC masing-masing mara ke suku akhir dalam kategori mereka di kejohanan Sime Darby FC. Kejohanan dua hari itu merupakan penampilan sulung kedua-dua skuad dan penutup yang membanggakan buat SACFC Girls bagi tahun 2026. Kejohanan itu berlangsung dari 11 hingga 13 Disember di Padang Sime Darby, Bukit Jelutong.
+The coaches and club management thank every player for giving her all on the pitch and every parent who made time to cheer the teams on from the touchline.|Barisan jurulatih dan pengurusan SACFC mengucapkan terima kasih kepada semua pemain atas semangat juang mereka, serta kepada ibu bapa yang meluangkan masa untuk memberi sokongan dari tepi padang sepanjang kejohanan.
+Looking ahead to 2027, SACFC Girls have received an invitation to compete in the FAM Liga Puteri and are also planning to enter the FAS Girls League. The club will now focus on recruiting players and setting a regular training schedule so both squads can keep developing together.|Menjelang musim 2027, SACFC Girls telah menerima jemputan untuk menyertai FAM Liga Puteri dan turut merancang untuk beraksi dalam FAS Girls League. Tumpuan kelab selepas ini ialah melengkapkan skuad dan menyusun latihan berkala supaya para pemain dapat terus bermain dan berkembang bersama SACFC.
+A SACFC Girls player drives forward with the ball.|Pemain SACFC Girls memecut ke hadapan dengan bola.
+The SACFC squad and coaching staff on the bench during a match.|Skuad dan barisan jurulatih SACFC di bangku simpanan ketika perlawanan.
+A SACFC defender challenges for the ball near the penalty area.|Pemain pertahanan SACFC merebut bola berhampiran kotak penalti.
+The coaching staff follow the play from the touchline.|Barisan jurulatih mengikuti perlawanan dari tepi padang.
+A SACFC Girls player looks up with the ball at her feet.|Pemain SACFC Girls mendongak dengan bola di kakinya.
 '''
 
 TRANSLATIONS = {}
