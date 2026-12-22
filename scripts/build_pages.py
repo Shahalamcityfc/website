@@ -31,6 +31,10 @@ GIRLS_QF_PAGE = 'girls-quarter-finals-2026.html'
 GIRLS_QF_TITLE = 'SACFC Girls U12 and U15 teams reach quarter-finals on tournament debut'
 GIRLS_QF_DESCRIPTION = 'Shah Alam City FC’s U12 and U15 girls’ teams reached the quarter-finals of the Sime Darby FC tournament on their debut.'
 GIRLS_QF_HERO = 'assets/news/girls-qf-hero.webp'
+WEEKLY_PAGE = 'weekly-news-2026-12-22.html'
+WEEKLY_TITLE = 'SACFC Weekly News Update'
+WEEKLY_DESCRIPTION = 'Pre-season is underway, girls’ recruitment is open, U14 Elite trials continue and 2027 sponsorship opportunities are available.'
+WEEKLY_HERO = 'assets/news/weekly-news-hero.webp'
 PROGRAMME_PAGE = 'programme-2027.html'
 PROGRAMME_TITLE = 'SACFC’s 2027 programme'
 PROGRAMME_DESCRIPTION = 'See which competitions our first team, Elite, Girls and Academy squads are preparing for in 2027.'
@@ -241,7 +245,7 @@ def shell(filename, title, description, body, hero_image='assets/first-team/phot
 <html lang="en" data-page="{filename}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | Shah Alam City FC</title><meta name="description" content="{escape(description)}">
 <meta name="theme-color" content="#5b142b"><meta property="og:title" content="{escape(title)} | Shah Alam City FC"><meta property="og:description" content="{escape(description)}"><meta property="og:type" content="website"><meta property="og:image" content="{ORIGIN}/{hero_image}"><meta property="og:locale" content="en_GB">
-<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=5b142b.3"><link rel="stylesheet" href="city-concept.css?v=5b142b"><script src="language.js"></script><script src="app.js" defer></script>
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="styles.css?v=5b142b.4"><link rel="stylesheet" href="city-concept.css?v=5b142b"><script src="language.js"></script><script src="app.js" defer></script>
 </head><body id="top" class="city-concept{' city-home' if filename=='index.html' else ''}">{header(filename)}<main id="main">{body}</main>{footer()}</body></html>'''
     write_bilingual_page(ROOT, filename, html, ORIGIN)
 
@@ -361,10 +365,20 @@ recruitment_date = '<time datetime="2026-11-17">17 November 2026</time>'
 elite_news_date = '<time datetime="2026-11-24">24 November 2026</time>'
 programme_date = '<time datetime="2026-11-27">27 November 2026</time>'
 girls_qf_date = '<time datetime="2026-12-15">15 December 2026</time>'
+weekly_news_date = '<time datetime="2026-12-22">22 December 2026</time>'
 club_news = f'''<section class="section club-news" id="club-news" aria-labelledby="club-news-title">
   <div class="container">
     <div class="city-section-title"><h2 id="club-news-title">Club News</h2></div>
     <div class="club-news-list">
+    <a class="club-news-card feature-news-card" href="{WEEKLY_PAGE}">
+      <img src="{WEEKLY_HERO}" width="1600" height="1067" alt="" loading="lazy">
+      <div class="club-news-card-copy">
+        {weekly_news_date}
+        <h3>{WEEKLY_TITLE}</h3>
+        <p>Pre-season action, girls’ recruitment, U14 Elite trials and 2027 sponsorship.</p>
+        <span class="text-link">Read the story</span>
+      </div>
+    </a>
     <a class="club-news-card feature-news-card" href="{GIRLS_QF_PAGE}">
       <img src="{GIRLS_QF_HERO}" width="1600" height="1067" alt="" loading="lazy">
       <div class="club-news-card-copy">
@@ -522,6 +536,49 @@ girls_qf = f'''<article class="section club-news-post">
   <div class="container news-gallery">{girls_qf_figures}</div>
 </article>'''
 shell(GIRLS_QF_PAGE, GIRLS_QF_TITLE, GIRLS_QF_DESCRIPTION, girls_qf, GIRLS_QF_HERO)
+
+weekly_news_gallery = [
+    ('assets/news/weekly-news-1.webp', 1600, 1067, 'A SACFC player drives forward with the ball against Air Selangor.'),
+    ('assets/news/weekly-news-2.webp', 1600, 1067, 'SACFC’s No. 20 controls the ball in midfield.'),
+    ('assets/news/weekly-news-3.webp', 1600, 1067, 'The SACFC coaching and backroom team before the match.'),
+]
+weekly_news_figures = ''.join(
+    f'<figure><img src="{src}" width="{w}" height="{h}" alt="{escape(caption)}" loading="lazy"><figcaption>{escape(caption)}</figcaption></figure>'
+    for src, w, h, caption in weekly_news_gallery
+)
+weekly_news_hero_caption = 'The SACFC squad before kick-off against Air Selangor.'
+weekly_news = f'''<article class="section club-news-post">
+  <div class="container club-news-post-grid">
+    <div>
+      <div class="club-news-post-meta"><a class="inline-link" href="index.html#club-news">Club News</a>{weekly_news_date}</div>
+      <h1>{WEEKLY_TITLE}</h1>
+      <h2>Pre-season underway as new faces compete for first-team places</h2>
+      <p class="club-news-post-intro">SHAH ALAM – Shah Alam City FC (SACFC) have returned to pre-season action as preparations gather pace ahead of the 2027 FAS Division 1 campaign.</p>
+      <p>The first team have completed three matches in the Wolves Pre Season League, with the coaching staff taking the opportunity to assess new signings and promising young talents competing for a place in next season’s squad.</p>
+      <p>Matches take place every Sunday at Arena 26, Shah Alam, with kick-off times at 4.00pm and 5.30pm.</p>
+      <h2>Girls’ recruitment remains open</h2>
+      <p>SACFC continue to expand their commitment to girls’ football, with recruitment remaining open for the Under-12 and Under-16 categories.</p>
+      <p>Interested players and parents are encouraged to contact our Academy Admin – <a class="inline-link" href="tel:+60183676442">018-367 6442</a>.</p>
+      <h2>U14 Elite Squad trials continue</h2>
+      <p>The search for promising young talent continues, with the next U14 Elite Squad trial scheduled for 27 December 2026 at 8.00am at Football Hub, Bandar Seri Coalfield.</p>
+      <p>Interested players born in 2014 may contact:</p>
+      <ul class="recruitment-competitions">
+        <li><a class="inline-link" href="tel:+60162573694">Coach Kamen – 016-257 3694</a></li>
+        <li><a class="inline-link" href="tel:+60133211038">Coach Akil – 013-321 1038</a></li>
+      </ul>
+      <h2>2027 sponsorship opportunities</h2>
+      <p>SACFC continue to welcome new sponsorship partners ahead of the 2027 season. The club invites businesses and brands to support community football development while gaining meaningful brand exposure through the club’s digital platforms, academy activities and community initiatives.</p>
+      <p>For sponsorship enquiries, please contact <a class="inline-link" href="mailto:latifi@shahalamcityfc.com">latifi@shahalamcityfc.com</a>.</p>
+      <p><strong>One City. One Team. Shah Alam City FC.</strong></p>
+    </div>
+    <figure class="recruitment-poster news-hero-figure">
+      <img src="{WEEKLY_HERO}" width="1600" height="1067" alt="{escape(weekly_news_hero_caption)}" fetchpriority="high">
+      <figcaption>{escape(weekly_news_hero_caption)}</figcaption>
+    </figure>
+  </div>
+  <div class="container news-gallery">{weekly_news_figures}</div>
+</article>'''
+shell(WEEKLY_PAGE, WEEKLY_TITLE, WEEKLY_DESCRIPTION, weekly_news, WEEKLY_HERO)
 
 first=f'''<section class="first-team-hero"><div class="container first-team-head"><div><p class="eyebrow light">SHAH ALAM CITY FC · FIRST TEAM</p><h1>WE CARRY<br><em>OUR CITY.</em></h1><p>Commitment in every session.<br>Pride in every match.</p></div><figure>{FIRST_TEAM_PHOTO.image(priority=True)}<figcaption>ONE BADGE. ONE TEAM. ONE CITY.</figcaption></figure></div></section>'''
 first+=f'''<section class="section"><div class="container intro-grid"><div><p class="eyebrow">THE FIRST TEAM</p><h2>ONE BADGE.<br>EVERY CHALLENGE.</h2></div><div><p class="lead">Our first team represents the ambition, identity and community of Shah Alam City FC.</p><p>We play with purpose: possession, technical quality, tactical understanding and discipline. The work happens together, from the training pitch to the final whistle.</p>{button('Contact team management','contact.html?topic=First+team','button-maroon')}</div></div></section>

@@ -662,6 +662,7 @@ dialog{border:0;max-width:calc(100vw - 40px);max-height:calc(100dvh - 36px);padd
   margin-top: 44px;
 }
 .news-gallery figure { margin: 0; }
+.news-gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .news-gallery img {
   display: block;
   width: 100%;

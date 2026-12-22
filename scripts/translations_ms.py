@@ -634,6 +634,30 @@ A SACFC Girls player battles for the ball near the goal with the referee watchin
 The SACFC goalkeeper clears the ball from the goal area.|Penjaga gol SACFC menendang bola keluar dari kawasan gol.
 SACFC’s No. 12 closes down a KL Havana player in midfield.|Pemain No. 12 SACFC menekan pemain KL Havana di tengah padang.
 Two SACFC Girls players contest the ball.|Dua pemain SACFC Girls berebut bola.
+SACFC Weekly News Update|Berita Mingguan SACFC
+22 December 2026|22 Disember 2026
+Pre-season action, girls’ recruitment, U14 Elite trials and 2027 sponsorship.|Aksi pramusim, pengambilan skuad puteri, ujian Skuad Elit B14 dan penajaan 2027.
+Pre-season is underway, girls’ recruitment is open, U14 Elite trials continue and 2027 sponsorship opportunities are available.|Pramusim bermula, pengambilan skuad puteri dibuka, ujian Skuad Elit B14 diteruskan dan peluang penajaan 2027 dibuka.
+Pre-season underway as new faces compete for first-team places|Persiapan musim 2027 semakin rancak, muka baharu mula diuji
+SHAH ALAM – Shah Alam City FC (SACFC) have returned to pre-season action as preparations gather pace ahead of the 2027 FAS Division 1 campaign.|SHAH ALAM – Shah Alam City FC (SACFC) kembali memulakan kempen pramusim sebagai persediaan menghadapi cabaran Liga FAS Divisyen 1 musim 2027.
+The first team have completed three matches in the Wolves Pre Season League, with the coaching staff taking the opportunity to assess new signings and promising young talents competing for a place in next season’s squad.|Sehingga kini, pasukan utama telah mengharungi tiga perlawanan dalam saingan Wolves Pre Season League. Barisan kejurulatihan turut mengambil kesempatan untuk menilai kemampuan pemain baharu dan bakat muda yang berpotensi memperkuatkan skuad utama musim hadapan.
+Matches take place every Sunday at Arena 26, Shah Alam, with kick-off times at 4.00pm and 5.30pm.|Perlawanan berlangsung setiap Ahad di Arena 26, Shah Alam pada pukul 4.00 petang dan 5.30 petang.
+Girls’ recruitment remains open|Pengambilan pemain skuad puteri masih dibuka
+SACFC continue to expand their commitment to girls’ football, with recruitment remaining open for the Under-12 and Under-16 categories.|SACFC terus memperluaskan pembangunan bola sepak wanita dengan membuka peluang kepada pemain perempuan kategori Bawah 12 dan Bawah 16 tahun untuk menyertai keluarga besar Sang Serigala.
+Interested players and parents are encouraged to contact our Academy Admin –|Ibu bapa dan pemain yang berminat boleh menghubungi Admin Akademi –
+U14 Elite Squad trials continue|Pemilihan Skuad Elit B14 diteruskan
+The search for promising young talent continues, with the next U14 Elite Squad trial scheduled for 27 December 2026 at 8.00am at Football Hub, Bandar Seri Coalfield.|Proses pencarian bakat bagi memperkuatkan Skuad Elit B14 masih berlangsung. Sesi pemilihan seterusnya akan diadakan pada 27 Disember 2026, pukul 8.00 pagi di Football Hub, Bandar Seri Coalfield.
+Interested players born in 2014 may contact:|Pemain kelahiran 2014 yang berminat boleh menghubungi:
+Coach Kamen – 016-257 3694|Jurulatih Kamen – 016-257 3694
+Coach Akil – 013-321 1038|Jurulatih Akil – 013-321 1038
+2027 sponsorship opportunities|Peluang penajaan musim 2027
+SACFC continue to welcome new sponsorship partners ahead of the 2027 season. The club invites businesses and brands to support community football development while gaining meaningful brand exposure through the club’s digital platforms, academy activities and community initiatives.|SACFC turut meneruskan usaha mendapatkan rakan penaja baharu bagi musim 2027. Kelab mengalu-alukan kerjasama bersama syarikat dan jenama yang ingin menyokong pembangunan bola sepak komuniti sambil memperluaskan keterlihatan jenama menerusi platform rasmi kelab, aktiviti akademi dan program komuniti.
+For sponsorship enquiries, please contact|Pertanyaan penajaan boleh dikemukakan kepada
+One City. One Team. Shah Alam City FC.|Satu Bandar. Satu Pasukan. Shah Alam City FC.
+The SACFC squad before kick-off against Air Selangor.|Skuad SACFC sebelum sepak mula menentang Air Selangor.
+A SACFC player drives forward with the ball against Air Selangor.|Pemain SACFC memecut ke hadapan dengan bola menentang Air Selangor.
+SACFC’s No. 20 controls the ball in midfield.|Pemain No. 20 SACFC mengawal bola di tengah padang.
+The SACFC coaching and backroom team before the match.|Barisan kejurulatihan dan sokongan SACFC sebelum perlawanan.
 '''
 
 TRANSLATIONS = {}
